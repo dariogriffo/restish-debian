@@ -1,0 +1,21 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+restish-*-linux-*/
+restish-*-linux-*.tar.gz
+checksums.txt
+restish-[0-9]*/
+/completions/
+/usr/
+/DEBIAN/
+/t/
+.restish_release_name
+
+.idea/*
+.DS_Store

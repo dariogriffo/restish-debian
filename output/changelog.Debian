@@ -1,0 +1,13 @@
+restish (FULL_VERSION) stable; urgency=low
+
+  ## v2.3.0 (2026-06-30)
+
+  - The config and auth packages are public API for applications that
+    embed Restish, plus a custom command surface for embedded CLIs.
+  - Auth header printing matches generated commands and refuses cookie
+    auth, so cookie values are not shown as reusable headers.
+  - Legacy config migration is skipped when an explicit config
+    environment is in use.
+
+  The complete upstream release notes live at
+  https://github.com/rest-sh/restish/releases

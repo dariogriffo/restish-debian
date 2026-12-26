@@ -1,0 +1,31 @@
+Source: restish
+Section: web
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Build-Depends: debhelper-compat (= 13), wget, ca-certificates
+Standards-Version: 4.6.2
+Homepage: https://rest.sh/
+Rules-Requires-Root: no
+
+Package: restish
+Architecture: amd64 arm64
+Depends: ${misc:Depends}
+Recommends: ca-certificates
+Suggests: xdg-utils
+Description: CLI for REST-ish HTTP APIs with OpenAPI-generated commands
+ Restish is a command-line client for HTTP APIs. Use it like curl with good
+ defaults ("restish get api.example.com/items", "restish post ... name: x"),
+ or connect an OpenAPI description ("restish api connect demo <url>") and get
+ a named command per API operation, with help, profiles, auth (API keys,
+ OAuth 2.0 client credentials and authorization code), shell completion and
+ automatic pagination. Responses can be filtered with shorthand or jq and
+ rendered as JSON, YAML, tables, NDJSON, gron and more; caching, retries and
+ TLS options are built in.
+ .
+ This package ships the restish command and bash, zsh and fish completions.
+ Upstream's optional plugins (restish-bulk, restish-csv, restish-mcp,
+ restish-pkcs11) are not included: install them with
+ "restish plugin install rest-sh/restish <name>".
+ .
+ HTTPS needs the system CA bundle (ca-certificates). The OAuth
+ authorization-code flow opens a browser with xdg-open.
